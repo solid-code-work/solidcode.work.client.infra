@@ -1,14 +1,17 @@
 using System.Windows.Forms;
+using System;
 
-namespace solidcode.work.client.infra.Extensions;
-
-public static class ControlExtensions
+namespace SolidCode.Work.Client.Infra.Extensions
 {
-    public static void InvokeIfRequired(this Control control, Action action)
+    public static class ControlExtensions
     {
-        if (control.InvokeRequired)
-            control.Invoke(action);
-        else
-            action();
+        public static void InvokeIfRequired(this Control control, Action action)
+        {
+            if (control.InvokeRequired)
+                control.Invoke(action);
+            else
+                action();
+        }
     }
 }
+
