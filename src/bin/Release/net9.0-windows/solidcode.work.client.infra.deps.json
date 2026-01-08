@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "SolidCode.Work.Client.Infra/1.0.3": {
+        "runtime": {
+          "SolidCode.Work.Client.Infra.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SolidCode.Work.Client.Infra/1.0.3": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

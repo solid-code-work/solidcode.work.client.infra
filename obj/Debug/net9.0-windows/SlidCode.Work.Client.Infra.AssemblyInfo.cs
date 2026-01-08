@@ -12,10 +12,10 @@ using System.Reflection;
 
 [assembly: System.Reflection.AssemblyCompanyAttribute("solidcode.work")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
-[assembly: System.Reflection.AssemblyDescriptionAttribute(("\n    Reusable client-side infrastructure utilities for WinForms and .NET applicat" +
-    "ions.\n  "))]
+[assembly: System.Reflection.AssemblyDescriptionAttribute(("\r\n    Reusable client-side infrastructure utilities for WinForms and .NET applica" +
+    "tions.\r\n  "))]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a2932f83bbd15bf08f05c99d5df5251ee6f76679")]
 [assembly: System.Reflection.AssemblyProductAttribute("SlidCode.Work.Client.Infra")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SlidCode.Work.Client.Infra")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

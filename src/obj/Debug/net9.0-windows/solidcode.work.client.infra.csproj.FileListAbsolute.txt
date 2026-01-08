@@ -1,0 +1,12 @@
+C:\Projects\solidcode.work.client.infra\src\obj\Debug\net9.0-windows\SolidCode.Work.Client.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\solidcode.work.client.infra\src\obj\Debug\net9.0-windows\SolidCode.Work.Client.Infra.AssemblyInfoInputs.cache
+C:\Projects\solidcode.work.client.infra\src\obj\Debug\net9.0-windows\SolidCode.Work.Client.Infra.AssemblyInfo.cs
+C:\Projects\solidcode.work.client.infra\src\obj\Debug\net9.0-windows\SolidCode.Work.Client.Infra.csproj.CoreCompileInputs.cache
+C:\Projects\solidcode.work.client.infra\src\obj\Debug\net9.0-windows\SolidCode.Work.Client.Infra.sourcelink.json
+C:\Projects\solidcode.work.client.infra\src\bin\Debug\net9.0-windows\SolidCode.Work.Client.Infra.deps.json
+C:\Projects\solidcode.work.client.infra\src\bin\Debug\net9.0-windows\SolidCode.Work.Client.Infra.dll
+C:\Projects\solidcode.work.client.infra\src\bin\Debug\net9.0-windows\SolidCode.Work.Client.Infra.pdb
+C:\Projects\solidcode.work.client.infra\src\obj\Debug\net9.0-windows\SolidCode.Work.Client.Infra.dll
+C:\Projects\solidcode.work.client.infra\src\obj\Debug\net9.0-windows\refint\SolidCode.Work.Client.Infra.dll
+C:\Projects\solidcode.work.client.infra\src\obj\Debug\net9.0-windows\SolidCode.Work.Client.Infra.pdb
+C:\Projects\solidcode.work.client.infra\src\obj\Debug\net9.0-windows\ref\SolidCode.Work.Client.Infra.dll

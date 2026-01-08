@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>SolidCode.Work.Client.Infra</id>
+    <version>1.0.2</version>
+    <authors>Sharman Rad</authors>
+    <description>Reusable WinForms client infrastructure (CRUD, MDI toolbar, guards, helpers).</description>
+    <tags>winforms mdi crud ui infrastructure</tags>
+    <repository type="git" url="https://github.com/yourrepo" commit="a2932f83bbd15bf08f05c99d5df5251ee6f76679" />
+    <dependencies>
+      <group targetFramework="net9.0-windows7.0" />
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net9.0-windows7.0">
+        <frameworkReference name="Microsoft.WindowsDesktop.App.WindowsForms" />
+      </group>
+    </frameworkReferences>
+  </metadata>
+  <files>
+    <file src="C:\Projects\solidcode.work.client.infra\src\bin\release\net9.0-windows\SolidCode.Work.Client.Infra.dll" target="lib\net9.0-windows7.0\SolidCode.Work.Client.Infra.dll" />
+  </files>
+</package>

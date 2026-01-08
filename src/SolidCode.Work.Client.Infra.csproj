@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <OutputType>Library</OutputType>
+
+    <PackageId>SolidCode.Work.Client.Infra</PackageId>
+    <Version>1.0.3</Version>
+    <Authors>Sharman Rad</Authors>
+        <Description>
+            Reusable WinForms client infrastructure (CRUD, MDI toolbar, guards, helpers).
+        </Description>
+    <IsPackable>true</IsPackable>
+    <IncludeBuildOutput>true</IncludeBuildOutput>
+    <NoBuild>false</NoBuild>
+  <PackageTags>winforms;mdi;crud;ui;infrastructure</PackageTags>
+  <RepositoryUrl>https://github.com/yourrepo</RepositoryUrl>
+  </PropertyGroup>
+
+</Project>
