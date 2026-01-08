@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
   <metadata>
-    <id>SlidCode.Work.Client.Infra</id>
+    <id>SolidCode.Work.Client.Infra</id>
     <version>1.0.0</version>
     <authors>Sharman Rad</authors>
     <license type="expression">MIT</license>
@@ -18,6 +18,6 @@
     </frameworkReferences>
   </metadata>
   <files>
-    <file src="C:\Projects\solidcode.work.client.infra\bin\Release\net9.0-windows\SlidCode.Work.Client.Infra.dll" target="lib\net9.0-windows7.0\SlidCode.Work.Client.Infra.dll" />
+    <file src="C:\Projects\solidcode.work.client.infra\bin\Release\net9.0-windows\SolidCode.Work.Client.Infra.dll" target="lib\net9.0-windows7.0\SolidCode.Work.Client.Infra.dll" />
   </files>
 </package>

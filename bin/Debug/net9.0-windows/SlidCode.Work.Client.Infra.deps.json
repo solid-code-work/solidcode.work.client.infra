@@ -6,15 +6,15 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v9.0": {
-      "SlidCode.Work.Client.Infra/1.0.0": {
+      "SolidCode.Work.Client.Infra/1.0.0": {
         "runtime": {
-          "SlidCode.Work.Client.Infra.dll": {}
+          "SolidCode.Work.Client.Infra.dll": {}
         }
       }
     }
   },
   "libraries": {
-    "SlidCode.Work.Client.Infra/1.0.0": {
+    "SolidCode.Work.Client.Infra/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

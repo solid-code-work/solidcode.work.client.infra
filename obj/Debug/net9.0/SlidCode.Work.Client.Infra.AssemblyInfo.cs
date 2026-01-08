@@ -16,8 +16,8 @@ using System.Reflection;
     "ions.\n  "))]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
 [assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
-[assembly: System.Reflection.AssemblyProductAttribute("SlidCode.Work.Client.Infra")]
-[assembly: System.Reflection.AssemblyTitleAttribute("SlidCode.Work.Client.Infra")]
+[assembly: System.Reflection.AssemblyProductAttribute("SolidCode.Work.Client.Infra")]
+[assembly: System.Reflection.AssemblyTitleAttribute("SolidCode.Work.Client.Infra")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
 [assembly: System.Reflection.AssemblyMetadataAttribute("RepositoryUrl", "https://github.com/yourname/solidcode.work")]
 

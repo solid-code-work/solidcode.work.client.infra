@@ -1,15 +1,15 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Projects\\solidcode.work.client.infra\\SlidCode.Work.Client.Infra.csproj": {}
+    "C:\\Projects\\solidcode.work.client.infra\\SolidCode.Work.Client.Infra.csproj": {}
   },
   "projects": {
-    "C:\\Projects\\solidcode.work.client.infra\\SlidCode.Work.Client.Infra.csproj": {
+    "C:\\Projects\\solidcode.work.client.infra\\SolidCode.Work.Client.Infra.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Projects\\solidcode.work.client.infra\\SlidCode.Work.Client.Infra.csproj",
-        "projectName": "SlidCode.Work.Client.Infra",
-        "projectPath": "C:\\Projects\\solidcode.work.client.infra\\SlidCode.Work.Client.Infra.csproj",
+        "projectUniqueName": "C:\\Projects\\solidcode.work.client.infra\\SolidCode.Work.Client.Infra.csproj",
+        "projectName": "SolidCode.Work.Client.Infra",
+        "projectPath": "C:\\Projects\\solidcode.work.client.infra\\SolidCode.Work.Client.Infra.csproj",
         "packagesPath": "C:\\Users\\Administrator\\.nuget\\packages\\",
         "outputPath": "C:\\Projects\\solidcode.work.client.infra\\obj\\",
         "projectStyle": "PackageReference",
