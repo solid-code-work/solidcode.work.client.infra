@@ -1,0 +1,4 @@
+/Users/PROJECTS/SlidCode.Work.Client.Infra/obj/Debug/net9.0-windows/SlidCode.Work.Client.Infra.GeneratedMSBuildEditorConfig.editorconfig
+/Users/PROJECTS/SlidCode.Work.Client.Infra/obj/Debug/net9.0-windows/SlidCode.Work.Client.Infra.AssemblyInfoInputs.cache
+/Users/PROJECTS/SlidCode.Work.Client.Infra/obj/Debug/net9.0-windows/SlidCode.Work.Client.Infra.AssemblyInfo.cs
+/Users/PROJECTS/SlidCode.Work.Client.Infra/obj/Debug/net9.0-windows/SlidCode.Work.Client.Infra.csproj.CoreCompileInputs.cache

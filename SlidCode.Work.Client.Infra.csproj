@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+     <Version>1.0.0</Version>
+  <Authors>Sharman Rad</Authors>
+  <Company>solidcode.work</Company>
+  <Description>
+    Reusable client-side infrastructure utilities for WinForms and .NET applications.
+  </Description>
+  <RepositoryUrl>https://github.com/yourname/solidcode.work</RepositoryUrl>
+  <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+</Project>
